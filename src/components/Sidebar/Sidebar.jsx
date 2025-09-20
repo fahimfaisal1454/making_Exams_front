@@ -229,6 +229,10 @@ export default function Sidebar() {
               <FaRegCalendarAlt className="text-lg" />
               {!collapsed && "Class Routine"}
             </NavLink>
+             <NavLink to="/dashboard/result-manager" className={navLinkStyle}>
+              <FaRegCalendarAlt className="text-lg" />
+              {!collapsed && "Add Exam & Results"}
+            </NavLink>
             <NavLink to="/dashboard/add-result" className={navLinkStyle}>
               <FaRegCalendarAlt className="text-lg" />
               {!collapsed && "Add Result"}

@@ -48,6 +48,7 @@ import ClassTimetable from "./pages/DashboardPages/academics/ClassTimetable.jsx"
 import ManageClassrooms from "./pages/DashboardPages/academics/ManageClassrooms.jsx";
 import StudentAttendance from "./pages/DashboardPages/academics/StudentAttendance.jsx";
 import StudentPromotion from "./pages/DashboardPages/academics/StudentPromotion.jsx";
+import ResultManagers from "./pages/Admin/ResultManager.jsx";
 
 
 /* === Teacher Panel imports (new) === */
@@ -170,6 +171,7 @@ const router = createBrowserRouter([
       { path: "periods", element: <ManagePeriods /> }, 
       { path: "student-attendance", element: <StudentAttendance /> },
        { path: "student-promotion", element: <StudentPromotion /> },
+       { path: "result-manager", element: <ResultManagers/> },
     ],
   },
 
